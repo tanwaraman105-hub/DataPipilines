@@ -1,0 +1,25 @@
+# Core
+pyspark==3.5.1
+pyiceberg[pyarrow,duckdb,hive]==0.7.1
+pyarrow==15.0.2
+
+# Data quality
+great_expectations==0.18.19
+
+# Transformation
+dbt-core==1.8.7
+dbt-duckdb==1.8.2          # dbt adapter — DuckDB reads Iceberg files locally
+
+# Utilities
+requests==2.32.3            # Weather API ingestion
+python-dotenv==1.0.1
+loguru==0.7.2               # Clean structured logging
+pandas==2.2.2
+
+# Testing
+pytest==8.2.2
+pytest-mock==3.14.0
+
+# Linting (optional but good habit)
+flake8==7.1.0
+sqlfluff==3.1.0
