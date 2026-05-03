@@ -8,7 +8,7 @@
 [![Great Expectations](https://img.shields.io/badge/Great%20Expectations-0.18-ff69b4)](https://greatexpectations.io)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A production-grade, end-to-end data lakehouse built on the **medallion architecture** (Bronze → Silver → Gold), demonstrating senior-level data engineering patterns including open table formats, transformation-as-code, declarative orchestration, and automated data quality enforcement.
+A production-grade, end-to-end data lakehouse built on the **medallion architecture** (Bronze → Silver → Gold), demonstrating data engineering patterns including open table formats, transformation-as-code, declarative orchestration, and automated data quality enforcement.
 
 > **Why this project exists:** Most portfolio projects show *tools*. This project demonstrates *decisions* — why Iceberg over Delta, why dbt over raw SQL, how to enforce data contracts at the ingestion boundary, and how to make a pipeline observable from day one.
 
